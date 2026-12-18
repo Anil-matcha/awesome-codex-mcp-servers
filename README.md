@@ -266,6 +266,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Apple Notes](https://github.com/sirmews/apple-notes-mcp) - Read from the local Apple Notes database on macOS. `Py` `local`
 - [Logseq](https://github.com/apw124/logseq-mcp) - Interact with a Logseq knowledge graph. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Ingest Slack, Gmail, and web content into a searchable knowledge base. `TS` `local/remote` `official`
+- [Liliphant](https://github.com/walkover-mcp/liliphant) - Liliphant joins your meetings and remembers the work across all of them. `remote` `official`
 
 ## Files and document handling
 
