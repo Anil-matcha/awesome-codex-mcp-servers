@@ -333,6 +333,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/keturiosakys/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
+- [MSG91](https://github.com/walkover-mcp/msg91) - MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions. `remote` `official`
 
 ## Productivity and project management
 
