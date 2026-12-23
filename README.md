@@ -356,6 +356,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Stripe](https://github.com/stripe/agent-toolkit) - Manage payments, billing, and customers via the Stripe API. `TS` `local/remote` `official`
 - [PayPal](https://github.com/paypal/agent-toolkit) - Handle invoices, payments, disputes, and subscriptions. `TS` `local/remote` `official`
 - [Xero](https://github.com/XeroAPI/xero-mcp-server) - Manage invoices, contacts, and accounting data. `TS` `local` `official`
+- [Giddh](https://giddh.com/) - Cloud-based accounting for invoicing, GST compliance, inventory, banking, and financial reporting. `remote` `official`
 - [Chargebee](https://github.com/chargebee/agentkit) - Connect agents to the Chargebee subscription-billing platform. `TS` `local` `official`
 - [CoinGecko](https://github.com/coingecko/coingecko-typescript) - Crypto price and market data across coins and exchanges. `TS` `local/remote` `official`
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock-market and fundamentals data built for agents. `Py` `local`
